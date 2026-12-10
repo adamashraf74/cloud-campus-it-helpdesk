@@ -47,9 +47,10 @@ The proposed IT Help Desk follows a simple support process:
 
 ## Team Reflection
 
-We learned how to create and manage a GitHub repository.
-We learned how to organize tasks using GitHub Issues.
-The easiest step was creating branches and editing project files.
-The most challenging step was reviewing and merging Pull Requests.
-We practiced working together and reviewing each other's changes.
-This project improved our teamwork and understanding of GitHub collaboration.
+- We learned how to create and manage a GitHub repository.
+- We learned how to organize tasks using GitHub Issues.
+- The easiest step was creating branches and editing project files.
+- The most challenging step was reviewing and merging Pull Requests.
+- We practiced working together and reviewing each other's changes.
+- This project improved our teamwork and understanding of GitHub collaboration.
+ 
