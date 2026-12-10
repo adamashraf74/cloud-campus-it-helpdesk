@@ -43,3 +43,13 @@ The proposed IT Help Desk follows a simple support process:
 3. The IT support team reviews the request.
 4. The team works on solving the problem.
 5. The user can follow the request status until it is resolved.
+
+
+## Team Reflection
+
+Through this project, we learned how to create and manage a GitHub repository.
+We practiced writing and organizing project documentation.
+We learned how to create Issues to divide project tasks.
+Each team member created a separate branch and made commits.
+We practiced opening Pull Requests and reviewing each other's work.
+This project improved our understanding of teamwork and version control using GitHub.
