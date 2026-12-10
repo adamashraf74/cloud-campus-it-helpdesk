@@ -6,7 +6,7 @@
 | Team Member | GitHub Username | Contributions |
 |---|---|---|
 |Adam Ashraf Mostafa Elsayed| adamashraf74 | Project setup, repository creation, and README documentation. |
-|Malak Mohamed Mahrous | TEAMMATE_USERNAME | Project idea development, documentation, and project review. |
+|Malak Mohamed Mahrous | kokomohamed566jk-blip | Project idea development, documentation, and project review. |
 
 ## Team Collaboration
 
