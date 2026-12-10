@@ -23,3 +23,12 @@ The project proposes a simple cloud-based IT Help Desk service that allows users
 - Faster and easier access to IT support.
 - Better organization of technical support requests.
 - Easier tracking and follow-up of reported problems.
+
+## Common IT Support Categories
+
+The Cloud Campus IT Help Desk focuses on common technical problems, including:
+
+- Network and Wi-Fi connectivity.
+- University portal access.
+- Student account and password issues.
+- Learning management system problems.
