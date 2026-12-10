@@ -32,3 +32,14 @@ The Cloud Campus IT Help Desk focuses on common technical problems, including:
 - University portal access.
 - Student account and password issues.
 - Learning management system problems.
+
+ 
+ ## How the Help Desk Works
+
+The proposed IT Help Desk follows a simple support process:
+
+1. The user identifies a technical problem.
+2. The user submits a support request.
+3. The IT support team reviews the request.
+4. The team works on solving the problem.
+5. The user can follow the request status until it is resolved.
